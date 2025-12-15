@@ -1,0 +1,16 @@
+[project]
+name = "todo_project"
+version = "0.1.0"
+description = "A simple Django REST API application with async, logging, and educational examples."
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.0,<6.0",
+    "djangorestframework",
+    "django-filter",
+    "django-log-request-id",
+    "uvicorn[standard]",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
